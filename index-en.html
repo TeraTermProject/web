@@ -1,10 +1,10 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta http-equiv="Content-Style-Type" content="text/css">
-    <meta http-equiv="Content-Script-Type" content="text/javascript">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" type="text/css" href="teraterm.css">
+    <link rel="stylesheet" type="text/css" href="teraterm-responsive.css">
     <link rel="icon" href="/images/teraterm.ico">
     <link rel="icon" type="image/png" href="images/teraterm.png">
     <title>Tera Term Open Source Project</title>
@@ -19,59 +19,89 @@
 
 <body>
 
-<p>
-<table class="header">
-<tr>
-  <td>
-    <img src="./images/teraterm.png" width="64" hight="64">
-  </td>
-  <td>
-    <h1>Tera Term Home Page</h1>
-  </td>
-  <td style="text-align: right;vertical-align: bottom;">
-    <a href="index.html">Japanese Page</a>
-  </td>
-</tr>
-</table>
-</p>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<p class="menu">
-[<a href="https://github.com/TeraTermProject/teraterm">Project page</a>] 
-[<a href="/manual/5/en/about/copyright.html">License</a>] 
-[<a href="https://github.com/TeraTermProject/teraterm/releases">Download</a>] 
-[<a href="https://github.com/TeraTermProject/teraterm/actions/workflows/msbuild.yml?query=branch%3Amain">Snapshot</a>] 
-[<a href="/manual/5/en/">Document</a>] 
-[<a href="https://x.com/Tera_Term">𝕏</a>] 
-[<a href="#Source">SourceCode</a>] 
-[<a href="#Development">Development</a>] 
-</p>
+<header class="site-header">
+  <img src="./images/teraterm.png" width="64" height="64" alt="">
+  <h1>Tera Term Home Page</h1>
+</header>
 
+<nav class="menu" aria-label="Main menu">
+  <ul>
+    <li><a href="#Download">Download</a></li>
+    <li><a href="#Manual">Manual</a></li>
+    <li><a href="#Support">Support</a></li>
+    <li><a href="development-en.html">Developers</a></li>
+    <li><a href="https://github.com/TeraTermProject/teraterm">GitHub</a></li>
+    <li class="language"><a href="index.html" lang="ja" hreflang="ja">日本語</a></li>
+  </ul>
+</nav>
 
-<h2 id="Project">TeraTerm Project</h2>
+<main id="main">
 
-<p>
-TeraTerm Project would have been developed terminal emulator "Tera Term" and SSH module "TTSSH". This software is open source software under <a href="/manual/5/en/about/copyright.html">BSD License</a>. This is Tera Term Pro 2.3 succession version and is being officially recognized by the original author. Development is continuing in <a href="https://github.com/TeraTermProject/teraterm">Project Page</a> on GitHub.
+<p class="intro" id="Project">
+Tera Term is a terminal emulator for Windows that supports SSH, Telnet, and serial connections. It is open source software under the <a href="/manual/5/en/about/copyright.html">BSD License</a>, developed by TeraTerm Project.
 </p>
 
 <h2 id="Download">Download</h2>
 
+<p>The latest version is Tera Term 5.7.3 (released December 29, 2026).</p>
+
 <p>
-Latest version is available from GitHub <a href="https://github.com/TeraTermProject/teraterm/releases">release page</a>.<br>
-Current latest release is <a href="https://github.com/TeraTermProject/teraterm/releases/tag/v5.7.3">5.7.3</a>.
+<a class="download-button" href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.exe"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>Download (x64)</a>
+<span class="download-note">Installer for Windows x64 (EXE)</span>
 </p>
 
 <p>
-If you can get latest development version, the source code is available from <a href="https://github.com/TeraTermProject/teraterm">repository</a>.<br>
-<a href="https://github.com/TeraTermProject/teraterm/releases">Here</a> is the Old release, however we recommend using the latest release as possible.
+For 32-bit Windows or Windows on ARM, choose a file from the table below.
 </p>
+
+<table class="download" role="table">
+<caption>Tera Term 5.7.3 files</caption>
+<thead role="rowgroup">
+  <tr role="row">
+    <td role="cell"></td>
+    <th scope="col" role="columnheader">Installer</th>
+    <th scope="col" role="columnheader">Portable (ZIP)</th>
+  </tr>
+</thead>
+<tbody role="rowgroup">
+  <tr role="row">
+    <th scope="row" role="rowheader">x64 (64-bit) - recommended for most users</th>
+    <td role="cell" data-label="Installer"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.exe">teraterm-5.7.3-x64.exe</a></td>
+    <td role="cell" data-label="Portable (ZIP)"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.zip">teraterm-5.7.3-x64.zip</a></td>
+  </tr>
+  <tr role="row">
+    <th scope="row" role="rowheader">x86 (32-bit)</th>
+    <td role="cell" data-label="Installer"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.exe">teraterm-5.7.3-x86.exe</a></td>
+    <td role="cell" data-label="Portable (ZIP)"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.zip">teraterm-5.7.3-x86.zip</a></td>
+  </tr>
+  <tr role="row">
+    <th scope="row" role="rowheader">ARM64</th>
+    <td role="cell" data-label="Installer"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-arm64.exe">teraterm-5.7.3-arm64.exe</a></td>
+    <td role="cell" data-label="Portable (ZIP)"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-arm64.zip">teraterm-5.7.3-arm64.zip</a></td>
+  </tr>
+</tbody>
+</table>
+
+<p>
+<a href="https://github.com/TeraTermProject/teraterm/releases/tag/v5.7.3">5.7.3 release notes and checksums (GitHub)</a>
+</p>
+
+<p>
+Older versions are available from the <a href="https://github.com/TeraTermProject/teraterm/releases">list of releases on GitHub</a>, but we recommend using the latest version.<br>
+For information about the source code and snapshots, see the <a href="development-en.html">developer page</a>.
+</p>
+
+<!--
+<section class="notice" aria-labelledby="Security">
+<h2 id="Security">Important: Version 5.7.2 and earlier have vulnerabilities</h2>
+<p>Please update to 5.7.3. For details, see the <a href="SA/SA_2026-12-29_en.html">TTSSH2 security advisory (published December 29, 2026)</a>.</p>
+</section>
+-->
 
 <h2 id="Manual">Manual</h2>
 
-<p>
-Following manuals are available.<br>
-These manuals are the latest contents. New feature not including the release version will be written.<br>
-However, a user can check next version contents. Tera Term developer can preliminarily respond the user request.
-</p>
 <ul>
   <li>Tera Term 5
     <ul>
@@ -87,67 +117,36 @@ However, a user can check next version contents. Tera Term developer can prelimi
   </li>
 </ul>
 
+<p>
+These manuals are the latest contents. New feature not including the release version will be written.<br>
+However, a user can check next version contents. If you send fixes or requests for the next release in advance, it will be easier for the developers to respond.
+</p>
+
 <h2 id="Support">Support</h2>
 
 <p>
 Please report bugs, or you have a request to Tera Term, please post to <a href="https://github.com/TeraTermProject/teraterm/issues">issues</a>.
 </p>
 
-<!-- <p>
-The <a href="http://logmett.com/forum/">support forum</a> is maintanced by Boris Maisuradze. This forum is English only.
-</p> -->
+<h2 id="Development">Contribute to development</h2>
 
-<h2 id="Support">Code signing policy</h2>
-
-<p>
-Free code signing provided by <a href="https://about.signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>
-</p>
-
-Team members
+<p>The source code and development information are on the developer page.</p>
 <ul>
-  <li>Committers and reviewers: <a href="https://github.com/orgs/TeraTermProject/teams/tera-term-developpers">Tera Term Developers</a></li>
-  <li>Approvers: <a href="https://github.com/orgs/TeraTermProject/teams/signpath-approvers">SignPath Approvers</a></li>
+  <li id="Source"><a href="development-en.html#Source">Source code</a></li>
+  <li id="build"><a href="development-en.html#build">Development environment and build</a></li>
+  <li id="Snapshot"><a href="development-en.html#Snapshot">Snapshots (development builds)</a></li>
+  <li id="localize"><a href="development-en.html#localize">Translations</a></li>
 </ul>
 
-<p>
-Network Communication Policy:<br>
-This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
-</p>
+</main>
 
-<h2 id="Source">Source code</h2>
-
-<p>
-Repository: <a href="https://github.com/TeraTermProject/teraterm">https://github.com/TeraTermProject/teraterm</a>
-</p>
-
-<h2 id="Development">Development</h2>
-
-<h3 id="build">How to build source codes</h3>
-<p>
-Refer to <a href="https://teratermproject.github.io/manual/5/en/reference/develop.html">develop.html</a>.
-</p>
-
-<h3 id="localize">Translations</h3>
-<p>
-Tera Term language files to localize the menu and the message are as follows. If you want to add a new language, please download the provided `English.lng' file and translate it with your language. Also, e-mail the translated file to us.
-</p>
-
-<ul>
-  <li><a href="/manual/5/en/setup/lng.html">Tera Term 5</a> <a href="/manual/5/ja/setup/lng.html">(ja)</a></li>
-  <li><a href="/manual/4/en/setup/lng.html">Tera Term 4</a> <a href="/manual/4/ja/setup/lng.html">(ja)</a></li>
-</ul>
-
-<hr>
-
-<p>If you want to comment on this web site, please post to <a href="https://github.com/TeraTermProject/teraterm/issues">issues</a>.</p>
-
-<p>
-<script type="text/javascript">
-<!--
-document.write('(last modified on ' + document.lastModified + ')');
-//-->
-</script>
-</p>
+<footer class="site-footer">
+  <ul>
+    <li><a href="development-en.html#CodeSigning">Code signing policy</a></li>
+    <li><a href="/manual/5/en/about/copyright.html">License</a></li>
+    <li><a href="https://x.com/Tera_Term">𝕏 (@Tera_Term)</a></li>
+  </ul>
+</footer>
 
 </body>
 </html>

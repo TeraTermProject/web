@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="teraterm.css">
+    <link rel="stylesheet" type="text/css" href="teraterm-responsive.css">
+    <link rel="icon" href="/images/teraterm.ico">
+    <link rel="icon" type="image/png" href="images/teraterm.png">
+    <title>開発者向け情報 - Tera Term</title>
+    <meta property="og:title" content="開発者向け情報 - Tera Term">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://teratermproject.github.io/development.html">
+    <meta property="og:image" content="https://teratermproject.github.io/images/teraterm.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@Tera_Term">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">本文へ移動</a>
+
+<header class="site-header">
+  <img src="./images/teraterm.png" width="64" height="64" alt="">
+  <p class="site-name"><a href="index.html">Tera Term Home Page</a></p>
+</header>
+
+<nav class="menu" aria-label="メインメニュー">
+  <ul>
+    <li><a href="index.html#Download">ダウンロード</a></li>
+    <li><a href="index.html#Manual">マニュアル</a></li>
+    <li><a href="index.html#Support">サポート</a></li>
+    <li><a href="development.html" aria-current="page">開発者向け</a></li>
+    <li><a href="https://github.com/TeraTermProject/teraterm">GitHub</a></li>
+    <li class="language"><a href="development-en.html" lang="en" hreflang="en">English</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+
+<h1>開発者向け情報</h1>
+
+<p>
+TeraTerm Project は、ターミナルエミュレータ Tera Term、および SSH 対応拡張モジュール TTSSH の開発をしています。
+</p>
+
+<h2 id="Source">ソースコード</h2>
+
+<p>
+ソースコードは GitHub の <a href="https://github.com/TeraTermProject/teraterm">TeraTermProject/teraterm</a> で公開しています。開発もここで行っています。
+</p>
+
+<h2 id="build">開発環境とビルド</h2>
+
+<p>
+Tera Term をソースコードからビルドする手順は、マニュアルにまとめています。
+</p>
+
+<ol>
+  <li><a href="/manual/5/ja/reference/develop-environment.html">必要なツールとライブラリ</a></li>
+  <li><a href="/manual/5/ja/reference/develop-build.html#build-env">開発環境の構築</a></li>
+  <li><a href="/manual/5/ja/reference/develop-build.html#build-quick">ビルド手順</a></li>
+</ol>
+
+<p>
+ソースコード解説などは、<a href="/manual/5/ja/reference/develop.html">開発者向けマニュアルの目次</a>を参照してください。
+</p>
+
+<h2 id="Snapshot">Snapshot (開発版)</h2>
+
+<p>
+開発最先端のソースコードから自動的に作成したビルドは、<a href="https://github.com/TeraTermProject/teraterm/actions/workflows/msbuild.yml?query=branch%3Amain">GitHub Actions</a> にあります。通常の利用には、<a href="index.html#Download">リリース版</a>を推奨します。
+</p>
+
+<h2>開発者募集</h2>
+<p>
+TeraTerm Projectでは、共同開発者を募集しています。オープンソース開発に興味ある方は、プロジェクトチームまでご連絡願います。
+</p>
+
+<h2 id="localize">言語ファイル</h2>
+<p>
+Tera Termのメニューやメッセージをローカライズするための、言語ファイルについては次のリンクを参照ください。他言語への翻訳を行われた場合は、プロジェクトチームまでご連絡願います。
+</p>
+
+<ul>
+  <li><a href="/manual/5/ja/setup/lng.html">Tera Term 5</a> <a href="/manual/5/en/setup/lng.html">(en)</a></li>
+  <li><a href="/manual/4/ja/setup/lng.html">Tera Term 4</a> <a href="/manual/4/en/setup/lng.html">(en)</a></li>
+</ul>
+
+<h2 id="CodeSigning">Code signing policy</h2>
+
+<p>
+Free code signing provided by <a href="https://about.signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>
+</p>
+
+<h3>Team members</h3>
+<ul>
+  <li>Committers and reviewers: <a href="https://github.com/orgs/TeraTermProject/teams/tera-term-developpers">Tera Term Developers</a></li>
+  <li>Approvers: <a href="https://github.com/orgs/TeraTermProject/teams/signpath-approvers">SignPath Approvers</a></li>
+</ul>
+
+<h3>Network Communication Policy</h3>
+<p>
+This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
+</p>
+
+</main>
+
+<footer class="site-footer">
+  <ul>
+    <li><a href="#CodeSigning">Code signing policy</a></li>
+    <li><a href="/manual/5/ja/about/copyright.html">ライセンス</a></li>
+    <li><a href="https://x.com/Tera_Term">𝕏 (@Tera_Term)</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>

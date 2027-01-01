@@ -1,10 +1,10 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta http-equiv="Content-Style-Type" content="text/css">
-    <meta http-equiv="Content-Script-Type" content="text/javascript">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" type="text/css" href="teraterm.css">
+    <link rel="stylesheet" type="text/css" href="teraterm-responsive.css">
     <link rel="icon" href="/images/teraterm.ico">
     <link rel="icon" type="image/png" href="images/teraterm.png">
     <title>Tera Term Open Source Project</title>
@@ -19,59 +19,89 @@
 
 <body>
 
-<p>
-<table class="header">
-<tr>
-  <td>
-    <img src="./images/teraterm.png" width="64" hight="64">
-  </td>
-  <td>
-    <h1>Tera Term Home Page</h1>
-  </td>
-  <td style="text-align: right;vertical-align: bottom;">
-    <a href="index-en.html">English Page</a>
-  </td>
-</tr>
-</table>
-</p>
+<a class="skip-link" href="#main">本文へ移動</a>
 
-<p class="menu">
-[<a href="https://github.com/TeraTermProject/teraterm">Project page</a>] 
-[<a href="/manual/5/ja/about/copyright.html">License</a>] 
-[<a href="https://github.com/TeraTermProject/teraterm/releases">Download</a>]  
-[<a href="https://github.com/TeraTermProject/teraterm/actions/workflows/msbuild.yml?query=branch%3Amain">Snapshot</a>] 
-[<a href="/manual/5/ja/">Document</a>] 
-[<a href="https://x.com/Tera_Term">𝕏</a>] 
-[<a href="#Source">SourceCode</a>] 
-[<a href="#Development">Development</a>] 
-</p>
+<header class="site-header">
+  <img src="./images/teraterm.png" width="64" height="64" alt="">
+  <h1>Tera Term Home Page</h1>
+</header>
 
+<nav class="menu" aria-label="メインメニュー">
+  <ul>
+    <li><a href="#Download">ダウンロード</a></li>
+    <li><a href="#Manual">マニュアル</a></li>
+    <li><a href="#Support">サポート</a></li>
+    <li><a href="development.html">開発者向け</a></li>
+    <li><a href="https://github.com/TeraTermProject/teraterm">GitHub</a></li>
+    <li class="language"><a href="index-en.html" lang="en" hreflang="en">English</a></li>
+  </ul>
+</nav>
 
-<h2 id="Project">TeraTerm Project</h2>
+<main id="main">
 
-<p>
-TeraTerm Project は、ターミナルエミュレータ Tera Term 、および SSH 対応拡張モジュール TTSSH の開発をしています。<a href="/manual/5/ja/about/copyright.html">BSDライセンス</a>に基づくオープンソース・ソフトウェアです。オリジナルの Tera Term Pro 2.3 の原作者公認の後継版です。開発は、GitHub 上の<a href="https://github.com/TeraTermProject/teraterm">プロジェクトページ</a>で行われています。
+<p class="intro" id="Project">
+Tera Term は、SSH・Telnet・シリアル接続に対応した Windows 用のターミナルエミュレータです。<a href="/manual/5/ja/about/copyright.html">BSD ライセンス</a>のオープンソースソフトウェアで、TeraTerm Project が開発しています。
 </p>
 
 <h2 id="Download">ダウンロード</h2>
 
+<p>最新版は Tera Term 5.7.3 (2026年12月29日公開) です。</p>
+
 <p>
-最新のリリースは、GitHub より<a href="https://github.com/TeraTermProject/teraterm/releases">ダウンロード</a>することができます。<br>
-現在の最新版は <a href="https://github.com/TeraTermProject/teraterm/releases/tag/v5.7.3">5.7.3</a> です。
+<a class="download-button" href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.exe"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>ダウンロード (x64)</a>
+<span class="download-note">Windows x64 用インストーラー (EXE)</span>
 </p>
 
 <p>
-いち早く最新版を試したい方は、<a href="https://github.com/TeraTermProject/teraterm">リポジトリ</a>からソースコードを入手することができます。<br>
-古いリリースは<a href="https://github.com/TeraTermProject/teraterm/releases">こちら</a>から入手可能ですが、なるべく最新版を利用することを推奨します。
+32ビット版 Windows、ARM 版 Windows の方は、下の表から選んでください。
 </p>
+
+<table class="download" role="table">
+<caption>Tera Term 5.7.3 のファイル一覧</caption>
+<thead role="rowgroup">
+  <tr role="row">
+    <td role="cell"></td>
+    <th scope="col" role="columnheader">インストーラー</th>
+    <th scope="col" role="columnheader">ポータブル (ZIP)</th>
+  </tr>
+</thead>
+<tbody role="rowgroup">
+  <tr role="row">
+    <th scope="row" role="rowheader">x64 (64-bit) - 通常はこちら</th>
+    <td role="cell" data-label="インストーラー"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.exe">teraterm-5.7.3-x64.exe</a></td>
+    <td role="cell" data-label="ポータブル (ZIP)"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.zip">teraterm-5.7.3-x64.zip</a></td>
+  </tr>
+  <tr role="row">
+    <th scope="row" role="rowheader">x86 (32-bit)</th>
+    <td role="cell" data-label="インストーラー"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.exe">teraterm-5.7.3-x86.exe</a></td>
+    <td role="cell" data-label="ポータブル (ZIP)"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.zip">teraterm-5.7.3-x86.zip</a></td>
+  </tr>
+  <tr role="row">
+    <th scope="row" role="rowheader">ARM64</th>
+    <td role="cell" data-label="インストーラー"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-arm64.exe">teraterm-5.7.3-arm64.exe</a></td>
+    <td role="cell" data-label="ポータブル (ZIP)"><a href="https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-arm64.zip">teraterm-5.7.3-arm64.zip</a></td>
+  </tr>
+</tbody>
+</table>
+
+<p>
+<a href="https://github.com/TeraTermProject/teraterm/releases/tag/v5.7.3">5.7.3 の変更点とハッシュ値 (GitHub)</a>
+</p>
+
+<p>
+過去のバージョンは <a href="https://github.com/TeraTermProject/teraterm/releases">GitHub のリリース一覧</a>から入手できますが、なるべく最新版を利用することを推奨します。<br>
+ソースコードやSnapshotについては、<a href="development.html">開発者向けページ</a>を参照してください。
+</p>
+
+<!--
+<section class="notice" aria-labelledby="Security">
+<h2 id="Security">重要: 5.7.2 以前のバージョンには脆弱性があります</h2>
+<p>5.7.3 に更新してください。詳しくは <a href="SA/SA_2026-12-29.html">TTSSH2 における複数の脆弱性 (2026年12月29日公開)</a> を参照してください。</p>
+</section>
+-->
 
 <h2 id="Manual">マニュアル</h2>
 
-<p>
-以下のマニュアルがあります。<br>
-ここのマニュアルは開発最先端のものです。リリース版には実装されていない内容が含まれていることがあります。<br>
-しかし、ユーザは次のリリース内容を知ることができます。リリース内容に関する修正や要望を事前に挙げていただければ、開発者が対応しやすくなります。
-</p>
 <ul>
   <li>Tera Term 5
     <ul>
@@ -87,72 +117,36 @@ TeraTerm Project は、ターミナルエミュレータ Tera Term 、および 
   </li>
 </ul>
 
+<p>
+ここのマニュアルは開発最先端のものです。リリース版には実装されていない内容が含まれていることがあります。<br>
+しかし、ユーザは次のリリース内容を知ることができます。次のリリースに関する修正や要望を事前に挙げていただければ、開発者が対応しやすくなります。
+</p>
+
 <h2 id="Support">サポート</h2>
 
 <p>
 バグの報告や、機能の追加や変更をしてほしい場合には、<a href="https://github.com/TeraTermProject/teraterm/issues">issues</a>までお願いします。
 </p>
 
-<!-- <p>
-英語の<a href="http://logmett.com/forum/">フォーラム</a>が、Boris Maisuradze によって運営されています。
-</p> -->
+<h2 id="Development">開発に参加する</h2>
 
-<h2 id="Support">Code signing policy</h2>
-
-<p>
-Free code signing provided by <a href="https://about.signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>
-</p>
-
-Team members
+<p>ソースコードや開発に関する情報は、開発者向けページにまとめています。</p>
 <ul>
-  <li>Committers and reviewers: <a href="https://github.com/orgs/TeraTermProject/teams/tera-term-developpers">Tera Term Developers</a></li>
-  <li>Approvers: <a href="https://github.com/orgs/TeraTermProject/teams/signpath-approvers">SignPath Approvers</a></li>
+  <li id="Source"><a href="development.html#Source">ソースコード</a></li>
+  <li id="build"><a href="development.html#build">開発環境とビルド</a></li>
+  <li id="Snapshot"><a href="development.html#Snapshot">Snapshot (開発版)</a></li>
+  <li id="localize"><a href="development.html#localize">言語ファイル</a></li>
 </ul>
 
-<p>
-Network Communication Policy:<br>
-This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
-</p>
+</main>
 
-<h2 id="Source">ソースコード</h2>
-
-<p>
-リポジトリ: <a href="https://github.com/TeraTermProject/teraterm">https://github.com/TeraTermProject/teraterm</a>
-</p>
-
-<h2 id="Development">開発情報</h2>
-
-<h3>開発者募集</h3>
-<p>
-TeraTerm Projectでは、共同開発者を募集しています。オープンソース開発に興味ある方は、プロジェクトチームまでご連絡願います。
-</p>
-
-<h3 id="build">ソースコードのビルド方法</h3>
-<p>
-<a href="/manual/5/ja/reference/develop.html">develop.html</a>を参照願います。
-</p>
-
-<h3 id="localize">言語ファイル</h3>
-<p>
-Tera Termのメニューやメッセージをローカライズするための、言語ファイルについては次のリンクを参照ください。他言語への翻訳を行われた場合は、プロジェクトチームまでご連絡願います。
-</p>
-
-<ul>
-  <li><a href="/manual/5/ja/setup/lng.html">Tera Term 5</a> <a href="/manual/5/en/setup/lng.html">(en)</a></li>
-  <li><a href="/manual/4/ja/setup/lng.html">Tera Term 4</a> <a href="/manual/4/en/setup/lng.html">(en)</a></li>
-</ul>
-
-<hr>
-
-<p>If you want to comment on this web site, please post to <a href="https://github.com/TeraTermProject/teraterm/issues">issues</a>.</p>
-
-<p>
-<script type="text/javascript">
-<!--
-document.write('(last modified on ' + document.lastModified + ')');
-//-->
-</script>
-</p>
+<footer class="site-footer">
+  <ul>
+    <li><a href="development.html#CodeSigning">Code signing policy</a></li>
+    <li><a href="/manual/5/ja/about/copyright.html">ライセンス</a></li>
+    <li><a href="https://x.com/Tera_Term">𝕏 (@Tera_Term)</a></li>
+  </ul>
+</footer>
 
 </body>
 </html>
