@@ -1,203 +1,258 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>History of Tera Term & TTSSH icon</title>
-<script src="https://code.jquery.com/jquery-2.2.4.js"></script>
-<script src="https://code.highcharts.com/stock/highstock.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History of Tera Term &amp; TTSSH icon</title>
+<meta name="claude:search" content="Tera Term と TTSSH のアイコンの年表。幅768px以上では左右にスクロールする横型、768px未満では1行が1年の縦の表に切り替わる。白地に青と緑。">
+<style>
+/* 色・文字・余白・角丸はデジタル庁デザインシステムのトークンの値 */
+:root {
+	color-scheme: light;
+	--blue-50: #e8f1fe;
+	--blue-100: #d9e6ff;
+	--blue-900: #0017c1;
+	--gray-50: #f2f2f2;
+	--gray-200: #cccccc;
+	--gray-420: #949494;
+	--gray-536: #767676;
+	--gray-700: #4d4d4d;
+	--gray-800: #333333;
+	--gray-900: #1a1a1a;
+	--green-800: #197a4b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--gray-900); background: #ffffff; font: 16px/1.7 'Noto Sans JP', sans-serif; letter-spacing: 0.02em; }
+:focus-visible { outline: 4px solid #000000; outline-offset: 2px; border-radius: 4px; box-shadow: 0 0 0 2px #ffd43d; }
+main { max-width: 1152px; margin: 0 auto; padding: 0 16px 64px; }
+h1 { margin: 40px 0 16px; font-size: 32px; line-height: 1.5; letter-spacing: 0.01em; }
+p { margin: 0 0 16px; }
+@media (max-width: 767px) { h1 { margin-top: 24px; font-size: 26px; } }
 
-<script type="text/javascript">
-<!--
-$(function () {
-    $('#container').highcharts({
-        title: 'Tera Term & TTSSH icon history',
-        credits: false,
-        chart: {
-            height: 420,
-            marginLeft: 50,
-            marginRight: 50,
-        },
-        yAxis: [{
-            title: {
-                text: 'Windows',
-            },
-            height: '15%',
-            top: '85%',
-        },{
-            title: {
-                text: 'Icon',
-            },
-            height: '15%',
-            top: '70%',
-        },{
-            title: {
-                text: null,
-            },
-            height: '30%',
-            top: '40%',
-        },{
-            title: {
-                text: null,
-            },
-            height: '30%',
-            top: '10%',
-        }],
-        xAxis: {
-            type: 'datetime',
-            plotBands: [{
-                color: '#FCFFC5',
-                from: Date.UTC(1994, 2-1, 24),
-                to: Date.UTC(1998, 3-1, 10),
-                label: {
-                    text: 'T. Teranishi',
-                    style: {
-                        color: '#999999'
-                    }
-                }
-            },
-            {
-                color: '#CCCCCC',
-                from: Date.UTC(1998, 3-1, 10),
-                to: Date.UTC(2004, 3-1, 2),
-                label: {
-                    text: null,
-                    style: {
-                        color: '#999999'
-                    }
-                }
-            },
-            {
-                color: '#C5FCFF',
-                from: Date.UTC(2004, 3-1, 2),
-                to: Date.now(),
-                label: {
-                    text: 'Yutaka Hirata / TeraTerm Project',
-                    style: {
-                        color: '#999999'
-                    }
-                }
-            }]
-        },
-        series: [{
-            type: 'flags',
-            name: 'Windows',
-            color: '#000000',
-            shape: 'squarepin',
-            y: -30,
-            data: [
-                { x: Date.UTC(1992,  4-1,  6), text: 'Windows 3.1',     title: 'Windows 3.1', shape: 'squarepin' },
-                { x: Date.UTC(1995,  8-1, 25), text: 'Windows 95',      title: '95',          shape: 'squarepin' },
-                { x: Date.UTC(1998,  6-1, 25), text: 'Windows 98',      title: '98',          shape: 'squarepin' },
-                { x: Date.UTC(2000,  9-1, 14), text: 'Windows Me',      title: 'Me',          shape: 'squarepin' },
-            ],
-            showInLegend: false
-        },{
-            type: 'flags',
-            name: 'Windows NT',
-            color: '#000000',
-            shape: 'squarepin',
-            y: -50,
-            data: [
-                { x: Date.UTC(1993,  7-1, 27), text: 'Windows NT 3.1',  title: 'NT 3.1' ,     shape: 'squarepin' },
-                { x: Date.UTC(1994,  9-1, 21), text: 'Windows NT 3.5',  title: 'NT 3.5' ,     shape: 'squarepin' },
-                { x: Date.UTC(1995,  5-1, 30), text: 'Windows NT 3.51', title: 'NT 3.51',     shape: 'squarepin' },
-                { x: Date.UTC(1996,  9-1,  3), text: 'Windows NT 4.0',  title: 'NT 4.0',      shape: 'squarepin' },
-                { x: Date.UTC(2000,  2-1, 18), text: 'Windows 2000',    title: '2000',        shape: 'squarepin' },
-                { x: Date.UTC(2001, 10-1, 25), text: 'Windows XP',      title: 'XP',          shape: 'squarepin' },
-                { x: Date.UTC(2007,  1-1, 30), text: 'Windows Vista',   title: 'Vista',       shape: 'squarepin' },
-                { x: Date.UTC(2009, 10-1, 22), text: 'Windows 7',       title: '7',           shape: 'squarepin' },
-                { x: Date.UTC(2012, 10-1, 26), text: 'Windows 8',       title: '8',           shape: 'squarepin' },
-                { x: Date.UTC(2013, 10-1, 18), text: 'Windows 8.1',     title: '8.1',         shape: 'squarepin' },
-                { x: Date.UTC(2015,  7-1, 28), text: 'Windows 10',      title: '10',          shape: 'squarepin' },
-                { x: Date.UTC(2021, 10-1,  5), text: 'Windows 11',      title: '11',          shape: 'squarepin' },
-            ],
-            showInLegend: false
-        },{
-            type: 'flags',
-            name: 'icon',
-            color: '#333333',
-            shape: 'squarepin',
-            y: -40,
-            yAxis: 1,
-            data: [
-                { x: Date.UTC(2001, 10-1, 25), text: 'Windows XP (3D icon)', title: 'Windows XP<br />3D icon', shape: 'squarepin' },
-                { x: Date.UTC(2011,  9-1, 18), text: 'iOS 7 (flat design)', title: 'iOS 7<br />flat design', shape: 'squarepin' },
-                { x: Date.UTC(2017,  5-1, 12), text: 'Microsoft Build 2017 (fluent design)', title: 'fluent design', shape: 'squarepin' },
-            ],
-            showInLegend: false
-        },{
-            type: 'flags',
-            name: 'Tera Term',
-            color: '#333333',
-            shape: 'squarepin',
-            y: -30,
-            yAxis: 2,
-            data: [
-                { x: Date.UTC(1994,  2-1, 24), text: 'Tera Term 0.0 (16bit)', title: 'Tera Term 0.0', shape: 'squarepin' },
-                { x: Date.UTC(1996,  6-1,  7), text: 'Tera Term Pro 2.0 (32bit)', title: 'Tera Term Pro 2.0', shape: 'squarepin' },
-                { x: Date.UTC(1998,  3-1, 10), text: 'Tera Term Pro 2.3 (latest original)', title: 'Pro 2.3', shape: 'squarepin' },
-                { x: Date.UTC(2004,  3-1,  2), text: 'Tera Term Pro 2.3 UTF-8 1.00 (restart)', title: 'Pro 2.3+UTF-8 1.00', shape: 'squarepin' },
-                { x: Date.UTC(2008,  6-1, 25), text: 'Tera Term 4.59 (remove "Pro")', title: 'Tera Term 4.59', shape: 'squarepin' },
-                { x: Date.UTC(2023, 10-1, 15), text: 'Tera Term 5.0', title: 'Tera Term 5.0', shape: 'squarepin' },
-            ],
-            showInLegend: false
-        },{
-            type: 'flags',
-            name: 'TTSSH',
-            color: '#333333',
-            shape: 'squarepin',
-            yAxis: 3,
-            y: -30,
-            data: [
-                { x: Date.UTC(1998,  5-1, 20), text: 'TTSSH 1.0', title: 'TTSSH 1.0', shape: 'squarepin' },
-                { x: Date.UTC(2001,  2-1, 18), text: 'TTSSH 1.5.4 (latest original)', title: '1.5.4', shape: 'squarepin' },
-                { x: Date.UTC(2004, 10-1, 11), text: 'TTSSH2 1.00 alpha2 (restart)', title: 'TTSSH2 1.00 alpha2', shape: 'squarepin' },
-                { x: Date.UTC(2023, 10-1, 15), text: 'TTSSH 3.0', title: 'TTSSH 3.0', shape: 'squarepin' },
-            ],
-            showInLegend: false
-        },{
-            type: 'flags',
-            name: 'Tera Term icon',
-            color: '#333333',
-            fillColor: '#7cb5ec',
-            useHTML: true,
-            yAxis: 2,
-            y: -80,
-            data: [
-                { x: Date.UTC(1994,  2-1, 24), text: '0.0',  title: '<img src="https://teratermproject.github.io/icon_history/teraterm-1.png" /><br />0.0',  shape: 'squarepin' },
-                { x: Date.UTC(1998,  3-1, 10), text: '2.3',  title: '<img src="https://teratermproject.github.io/icon_history/teraterm-2.png" /><br />2.3',  shape: 'squarepin' },
-                { x: Date.UTC(2006,  7-1, 26), text: '4.42', title: '<img src="https://teratermproject.github.io/icon_history/teraterm-3.png" /><br />4.42', shape: 'squarepin' },
-                { x: Date.UTC(2008,  6-1, 25), text: '4.59', title: '<img src="https://teratermproject.github.io/icon_history/teraterm-4.png" /><br />4.59', shape: 'squarepin' },
-                { x: Date.UTC(2016,  3-1, 31), text: '4.91', title: '<img src="https://teratermproject.github.io/icon_history/teraterm-5.png" /><br />4.91', shape: 'squarepin' },
-                { x: Date.UTC(2023, 10-1, 15), text: '5.0',  title: '<img src="https://teratermproject.github.io/icon_history/teraterm-6.png" /><br />5.0',  shape: 'squarepin' },
-            ],
-            showInLegend: false
-        },{
-            type: 'flags',
-            name: 'TTSSH icon',
-            color: '#333333',
-            fillColor: '#7cb5ec',
-            useHTML: true,
-            yAxis: 3,
-            y: -80,
-            data: [
-                { x: Date.UTC(1998,  5-1, 20), text: '1.0',  title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-1.png" /><br />1.0',  shape: 'squarepin' },
-                { x: Date.UTC(2006,  7-1, 26), text: '2.30', title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-2.png" /><br />2.30', shape: 'squarepin' },
-                { x: Date.UTC(2008,  6-1, 25), text: '2.47', title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-3.png" /><br />2.47', shape: 'squarepin' },
-                { x: Date.UTC(2012, 12-1, 02), text: '2.63', title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-4.png" /><br />2.63', shape: 'squarepin' },
-                { x: Date.UTC(2014,  2-1, 28), text: '2.68', title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-5.png" /><br />2.68', shape: 'squarepin' },
-                { x: Date.UTC(2016,  3-1, 31), text: '2.77', title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-6.png" /><br />2.77', shape: 'squarepin' },
-                { x: Date.UTC(2023, 10-1, 15), text: '3.0',  title: '<img src="https://teratermproject.github.io/icon_history/ttsecure-7.png" /><br />3.0',  shape: 'squarepin' },
-            ],
-            showInLegend: false
-        }]
-    });
-});
-// -->
-</script>
+/* 768px 以上は横型年表、768px 未満は並行年表 */
+@media (min-width: 768px) {
+	table { display: none; }
 
+	.scroll { overflow-x: auto; border: 1px solid var(--gray-420); border-radius: 8px; }
+	/* --start、--years、--year-width は下のスクリプトが入れる */
+	.chart { --head: 112px; min-width: calc(var(--head) + var(--years) * var(--year-width)); }
+	.lane { position: relative; display: grid; grid-template-columns: var(--head) minmax(0, 1fr); border-top: 1px solid var(--gray-420); }
+	.lane:first-child { border: 0; }
+	.lane h2 { position: sticky; left: 0; z-index: 2; margin: 0; padding: 12px; font-size: 16px; line-height: 1.5; word-break: keep-all; background: #ffffff; border-right: 1px solid var(--gray-420); }
+	.lane ol { position: relative; height: calc(var(--rows) * 52px + 16px); margin: 0; padding: 0; list-style: none; }
+	.lane li { position: absolute; left: calc((var(--y) - var(--start)) * 100% / var(--years)); white-space: nowrap; }
+	.dots ol:not(.bars) li { top: calc(var(--r) * 52px + 12px); padding: 0 6px; font-size: 14px; line-height: 20px; letter-spacing: 0; border-left: 2px solid var(--gray-800); }
+	.dots ol:not(.bars) li.left { transform: translateX(-100%); border-left: 0; border-right: 2px solid var(--gray-800); text-align: right; }
+	.dots .des { background: var(--blue-50); }
+	.dots ol:not(.bars) time { display: block; color: var(--gray-700); }
+	.axis ol { height: 32px; }
+	.axis li { font-size: 14px; line-height: 32px; padding-left: 4px; border-left: 1px solid var(--gray-420); }
+	/* 帯の長さ = そのアイコンが使われた期間 */
+	.bars { height: 104px !important; }
+	.bars li { top: 12px; width: calc((var(--e) - var(--y)) * 100% / var(--years) - 2px); height: 88px; padding: 8px 2px; line-height: 20px; letter-spacing: 0; white-space: normal; background: var(--blue-100); border-top: 4px solid var(--blue-900); }
+	.bars.ss li { background: #e6f5ec; border-color: var(--green-800); }
+	/* 帯の途中までスクロールしても、帯の中にいる間は見えるようにする */
+	.bars .icon-version, .bars time { position: sticky; left: calc(var(--head) + 2px); z-index: 1; width: fit-content; }
+	.bars .icon-version { display: flex; align-items: center; gap: 4px; min-height: 32px; }
+	/* 前と同じアイコンの版。帯は塗らない */
+	.bars .again, .bars.ss .again { background: none; border-color: transparent; }
+	/* 開発の中断期間 */
+	.bars .pause, .bars.ss .pause { background: var(--gray-50); border-top: 4px dotted var(--gray-536); }
+	.bars img { flex: none; background: var(--gray-200); border-radius: 4px; }
+	.bars span { font-size: 14px; }
+	.bars b { font-size: 16px; }
+	.bars time { display: block; margin-top: 4px; font-size: 14px; white-space: nowrap; }
+}
+@media (max-width: 767px) {
+	.scroll { display: none; }
+
+	table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 14px; line-height: 1.5; letter-spacing: 0; }
+	thead th { position: sticky; top: 0; z-index: 1; padding: 8px 4px; text-align: left; background: #ffffff; box-shadow: inset 0 -2px #000000; }
+	thead th:first-child { width: 42px; }
+	/* 日付が1行に入る 114px を下限に、画面に合わせて広げる (表の列幅では max() に % を使えないので vw) */
+	thead th:nth-child(2) { width: max(114px, 27vw); }
+	tbody th { height: 56px; padding: 8px 4px; font-weight: 400; text-align: left; vertical-align: top; border-top: 1px solid var(--gray-420); }
+	td { padding: 8px 4px; vertical-align: top; border-top: 1px solid var(--gray-420); }
+	td ul { margin: 0; padding: 0; list-style: none; }
+	td li { margin-bottom: 4px; }
+	td li b, td li time { display: block; }
+	time { white-space: nowrap; }
+	td li time { color: var(--gray-700); }
+	.des { padding: 4px; background: var(--blue-50); border-radius: 4px; }
+	/* 太い横線 = アイコンが変わったところ */
+	.tt, .ss { border-top: 2px solid #000000; border-left: 4px solid var(--blue-900); }
+	.ss { border-left-color: var(--green-800); }
+	.tt.same, .ss.same { border-top: 1px solid var(--gray-420); }
+	/* 開発の中断期間。border の点線は行ごとに切れて間隔がずれるので、点を1本の背景で描く */
+	.tt.pause, .ss.pause { --dot: 4px; position: relative; border-top: 1px solid var(--gray-420); border-left-color: #ffffff; background: var(--gray-50); }
+	.pause::before { content: ''; position: absolute; top: 0; bottom: 0; left: calc(var(--dot) * -1); width: var(--dot); background: radial-gradient(circle closest-side, var(--gray-536) 90%, transparent) 0 0 / var(--dot) calc(var(--dot) * 2) round; }
+	.stay { position: sticky; top: 48px; }
+	.item { padding-bottom: 8px; }
+	.stay p { margin: 0; }
+	.ver { font-size: 15px; font-weight: 700; }
+	.ver span { white-space: nowrap; }
+	.rel { color: var(--gray-700); overflow-wrap: anywhere; }
+	/* 32x32 の画像をドットのまま2倍に拡大。TTSSH 1.0 は白い鍵を含むため下地はグレー */
+	.icon { display: inline-block; padding: 4px; background: var(--gray-200); border-radius: 8px; line-height: 0; }
+	.icon img { width: 64px; height: 64px; image-rendering: pixelated; }
+}
+</style>
 </head>
 <body>
-<div id="container"></div>
+<main>
+<h1>History of Tera Term &amp; TTSSH icon</h1>
+<noscript><p>This page requires JavaScript.</p></noscript>
+<div class="scroll" tabindex="0" role="region" aria-label="Icon timeline (scrolls horizontally)">
+<div class="chart" id="chart">
+<div class="lane axis"><h2>Year</h2><ol id="axis"></ol></div>
+<div class="lane"><h2>Tera Term</h2><div class="dots"><ol class="bars" id="teraterm"></ol><ol id="teraterm-versions"></ol></div></div>
+<div class="lane"><h2>TTSSH</h2><div class="dots"><ol class="bars ss" id="ttssh"></ol><ol id="ttssh-versions"></ol></div></div>
+<div class="lane dots"><h2>Windows and design</h2><ol id="events"></ol></div>
+</div>
+</div>
+<table>
+<thead><tr><th scope="col">Year</th><th scope="col">Windows and design</th><th scope="col">Tera Term</th><th scope="col">TTSSH</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</main>
+<script src="history-data.js"></script>
+<script>
+const byDate = (a, b) => a.date < b.date ? -1 : 1;
+const yearOf = e => Number(e.date.slice(0, 4));
+const el = id => document.getElementById(id);
+const dateText = date => `<time>${date}</time>`;
+const thisYear = new Date().getFullYear();
+const firstYear = Math.min(...[...events, ...teraterm, ...ttssh].map(yearOf));
+
+// アイコンが変わった版だけを取り出す (前と同じ画像なら変わっていない)
+const changedIcons = data => data.filter(e => e.icon).sort(byDate).filter((e, i, all) => !i || e.icon !== all[i - 1].icon);
+
+// Windows の発売とデザインの動きを兼ねる項目 (Windows XP) は、2つに分けて出す
+const splitRelease = e => e.design && e.name.startsWith('Windows') ? [{ date: e.date, name: e.name }, e] : [e];
+
+// ---------- 並行年表 (768px 未満) ----------
+
+// 「Windows とデザイン」の1年分のセル
+function eventCell(year) {
+	const list = events.filter(e => yearOf(e) === year).sort(byDate).flatMap(splitRelease);
+	return '<td><ul>' + list.map(e =>
+		`<li${e.design ? ' class="des"' : ''}>${e.design ? `<b>${e.design}</b>` : ''}${e.name} ${dateText(e.date)}</li>`
+	).join('') + '</ul></td>';
+}
+
+// 中断は、はじまった年の次の年から表示する
+const rowYear = e => e.until ? Math.min(yearOf(e) + 1, Number(e.until.slice(0, 4))) : yearOf(e);
+
+// 空白のところだけで折り返す (「UTF-8」を途中で切らない)
+const words = text => text.split(' ').map(w => `<span>${w}</span>`).join(' ');
+
+function itemHtml(e) {
+	if (e.until) return '';
+	return `<div class="item">
+		${e.icon ? `<div class="icon"><img src="${e.icon}" width="32" height="32" alt=""></div>` : ''}
+		<div>
+			<p class="ver">${words(e.version)}</p>
+			<p>${dateText(e.date)}</p>
+			${e.note ? `<p class="rel">${e.note}</p>` : ''}
+		</div>
+	</div>`;
+}
+
+// Tera Term と TTSSH のセル。次の項目がある年まで、縦につなげる
+function productCell(cls, data, year) {
+	const items = data.filter(e => rowYear(e) === year).sort(byDate);
+	if (!items.length && year !== firstYear) return '';
+
+	const nextYear = Math.min(thisYear + 1, ...data.map(rowYear).filter(y => y > year));
+	const rowspan = nextYear - year;
+	if (!items.length) return `<td rowspan="${rowspan}"></td>`;
+
+	if (items.every(e => e.until)) cls += ' pause';
+	else if (!items.some(e => changedIcons(data).includes(e))) cls += ' same';
+	return `<td class="${cls}" rowspan="${rowspan}"><div class="stay">${items.map(e => itemHtml(e)).join('')}</div></td>`;
+}
+
+let html = '';
+for (let year = firstYear; year <= thisYear; year++) {
+	html += `<tr><th scope="row">${year}</th>`
+		+ eventCell(year)
+		+ productCell('tt', teraterm, year)
+		+ productCell('ss', ttssh, year)
+		+ '</tr>';
+}
+el('rows').innerHTML = html;
+
+// ---------- 横型年表 (768px 以上) ----------
+
+const start = firstYear;
+const end = thisYear + 1;
+const years = end - start;
+const yearWidth = 72; // 1年の幅 (px)。大きくすると年表が横に広がる
+el('chart').style.setProperty('--start', start);
+el('chart').style.setProperty('--years', years);
+el('chart').style.setProperty('--year-width', yearWidth + 'px');
+
+// '2008-06-25' を 2008.48 のような年の位置にする
+function position(date) {
+	const y = Number(date.slice(0, 4));
+	return y + (new Date(date) - new Date(y + '-01-01')) / 86400000 / 366;
+}
+
+// 年の目盛り (最初の年と、5年ごと)
+const ticks = [start];
+for (let y = start + 1; y < end; y++) if (y % 5 === 0 && y - start > 1) ticks.push(y);
+el('axis').innerHTML = ticks.map(y => `<li style="--y:${y}">${y}</li>`).join('');
+
+// 縦線つきの項目。重なるものは下の段にずらす
+function drawLabels(id, list, label) {
+	list.sort(byDate);
+	el(id).innerHTML = list.map(e =>
+		`<li${e.design ? ' class="des"' : ''} style="--y:${position(e.date)}">${label(e)}${dateText(e.date)}</li>`
+	).join('');
+	const rowEnds = [];
+	[...el(id).children].forEach((li, i) => {
+		const width = (li.offsetWidth + 6) / yearWidth; // ラベルの幅 (年)
+		let from = position(list[i].date), to = from + width;
+		if (to > end) { // 右端からはみ出すときは左側に書く
+			li.classList.add('left');
+			[from, to] = [from - width, from];
+		}
+		let row = rowEnds.findIndex(e => e <= from);
+		if (row < 0) row = rowEnds.length;
+		rowEnds[row] = to;
+		li.style.setProperty('--r', row);
+	});
+	el(id).style.setProperty('--rows', rowEnds.length);
+}
+// アイコンの帯と、その下に並べるアイコンなしの版
+function drawIcons(id, data) {
+	const icons = changedIcons(data);
+	// 次にアイコンが変わるまでの帯。アイコンの右にバージョンと補足、下に日付を書く
+	const bar = (e, name) => {
+		const next = icons.find(i => i.date > e.date);
+		return `<li class="${name}" style="--y:${position(e.date)};--e:${next ? position(next.date) : end}"><div class="icon-version"><img src="${e.icon}" width="32" height="32" alt=""><span><b>${e.version}</b> ${e.note || ''}</span></div>${dateText(e.date)}</li>`;
+	};
+	const bars = icons.map(e => bar(e, 'changed'));
+	const pauses = data.filter(e => e.until).map(e =>
+		`<li class="pause" style="--y:${position(e.date)};--e:${position(e.until)}" aria-hidden="true"></li>`
+	);
+	const again = data.filter(e => e.icon && !icons.includes(e)).map(e => bar(e, 'again'));
+	el(id).innerHTML = bars.join('') + pauses.join('') + again.join('');
+	drawLabels(id + '-versions', data.filter(e => e.version && !e.icon), e => `<b>${e.version}</b> ${e.note || ''}`);
+}
+// 文字の幅を測って並べるので、画面に出ているときに描く
+const wide = matchMedia('(min-width: 768px)');
+function drawHorizontal() {
+	if (!wide.matches) return;
+	drawIcons('teraterm', teraterm);
+	drawIcons('ttssh', ttssh);
+	drawLabels('events', events.flatMap(splitRelease), e => e.design ? `<b>${e.design}</b> ${e.name}` : e.name);
+	// 右端 (最新の年) が見える状態から始める
+	const box = document.querySelector('.scroll');
+	box.scrollLeft = box.scrollWidth;
+}
+drawHorizontal();
+wide.addEventListener('change', drawHorizontal);
+</script>
 </body>
 </html>

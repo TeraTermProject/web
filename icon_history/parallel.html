@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History of Tera Term &amp; TTSSH icon</title>
+<meta name="claude:search" content="Tera Term と TTSSH のアイコンの変遷を、Windows の発売日やデザインの動きと同じ縦軸に並べた年表。1行が1年で、下へスクロールして読む。白地に青と緑の細い線、拡大したドット絵のアイコン。">
+<style>
+/* 色・文字・余白・角丸はデジタル庁デザインシステムのトークンの値 */
+:root {
+	color-scheme: light;
+	--blue-50: #e8f1fe;
+	--blue-900: #0017c1;
+	--gray-50: #f2f2f2;
+	--gray-200: #cccccc;
+	--gray-420: #949494;
+	--gray-536: #767676;
+	--gray-700: #4d4d4d;
+	--gray-900: #1a1a1a;
+	--green-800: #197a4b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--gray-900); background: #ffffff; font: 16px/1.7 'Noto Sans JP', sans-serif; letter-spacing: 0.02em; }
+:focus-visible { outline: 4px solid #000000; outline-offset: 2px; border-radius: 4px; box-shadow: 0 0 0 2px #ffd43d; }
+main { max-width: 1152px; margin: 0 auto; padding: 0 16px 64px; }
+h1 { margin: 40px 0 16px; font-size: 32px; line-height: 1.5; letter-spacing: 0.01em; }
+p { margin: 0 0 16px; }
+@media (max-width: 767px) { h1 { margin-top: 24px; font-size: 26px; } }
+/* 32x32 の画像をドットのまま2倍に拡大。TTSSH 1.0 は白い鍵を含むため下地はグレー */
+.icon { display: inline-block; padding: 8px; background: var(--gray-200); border-radius: 8px; line-height: 0; }
+.icon img { width: 64px; height: 64px; image-rendering: pixelated; }
+
+table { width: 100%; table-layout: fixed; border-collapse: collapse; line-height: 1.5; }
+thead th { position: sticky; top: 0; z-index: 1; padding: 12px; text-align: left; background: #ffffff; box-shadow: inset 0 -2px #000000; }
+thead th:first-child { width: 64px; }
+thead th:nth-child(2) { width: 26%; }
+tbody th { height: 56px; padding: 8px 12px; font-weight: 400; text-align: left; vertical-align: top; border-top: 1px solid var(--gray-420); }
+td { padding: 8px 12px; vertical-align: top; border-top: 1px solid var(--gray-420); }
+td ul { margin: 0; padding: 0; list-style: none; }
+td li { margin-bottom: 4px; }
+td li b, td li time { display: block; }
+time { white-space: nowrap; }
+td li time { color: var(--gray-700); font-size: 14px; }
+.des { padding: 4px 8px; background: var(--blue-50); border-radius: 4px; }
+/* 太い横線 = アイコンが変わったところ */
+.tt, .ss { border-top: 2px solid #000000; border-left: 8px solid var(--blue-900); }
+.ss { border-left-color: var(--green-800); }
+.tt.same, .ss.same { border-top: 1px solid var(--gray-420); }
+/* 開発の中断期間。border の点線は行ごとに切れて間隔がずれるので、点を1本の背景で描く */
+.tt.pause, .ss.pause { --dot: 8px; position: relative; border-top: 1px solid var(--gray-420); border-left-color: #ffffff; background: var(--gray-50); }
+.pause::before { content: ''; position: absolute; top: 0; bottom: 0; left: calc(var(--dot) * -1); width: var(--dot); background: radial-gradient(circle closest-side, var(--gray-536) 90%, transparent) 0 0 / var(--dot) calc(var(--dot) * 2) round; }
+.stay { position: sticky; top: 60px; }
+.item { display: flex; gap: 16px; padding-bottom: 8px; }
+.item > div { min-width: 0; }
+.icon { flex: none; align-self: start; }
+.no-icon { padding-left: 96px; }
+.stay p { margin: 0; }
+.ver { font-size: 18px; font-weight: 700; }
+.ver span { white-space: nowrap; }
+.rel { color: var(--gray-700); font-size: 14px; }
+@media (max-width: 767px) {
+	table { font-size: 14px; letter-spacing: 0; }
+	thead th, tbody th, td { padding: 8px 4px; }
+	thead th:first-child { width: 42px; }
+	/* 日付が1行に入る 114px を下限に、画面に合わせて広げる (表の列幅では max() に % を使えないので vw) */
+	thead th:nth-child(2) { width: max(114px, 27vw); }
+	.des { padding: 4px; }
+	.stay { top: 48px; }
+	.item { display: block; }
+	.no-icon { padding-left: 0; }
+	.stay .icon { padding: 4px; }
+	.ver { font-size: 15px; }
+	.rel { overflow-wrap: anywhere; }
+	.ver .product { display: none; }
+	.tt, .ss { border-left-width: 4px; }
+	.tt.pause, .ss.pause { --dot: 4px; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>History of Tera Term &amp; TTSSH icon</h1>
+<noscript><p>This page requires JavaScript.</p></noscript>
+<table>
+<thead><tr><th scope="col">Year</th><th scope="col">Windows and design</th><th scope="col">Tera Term</th><th scope="col">TTSSH</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</main>
+<script src="history-data.js"></script>
+<script>
+const byDate = (a, b) => a.date < b.date ? -1 : 1;
+const yearOf = e => Number(e.date.slice(0, 4));
+const thisYear = new Date().getFullYear();
+
+const dateText = date => `<time>${date}</time>`;
+
+// Windows の発売とデザインの動きを兼ねる項目 (Windows XP) は、2つに分けて出す
+const splitRelease = e => e.design && e.name.startsWith('Windows') ? [{ date: e.date, name: e.name }, e] : [e];
+
+// 「Windows とデザイン」の1年分のセル
+function eventCell(year) {
+	const list = events.filter(e => yearOf(e) === year).sort(byDate).flatMap(splitRelease);
+	return '<td><ul>' + list.map(e =>
+		`<li${e.design ? ' class="des"' : ''}>${e.design ? `<b>${e.design}</b>` : ''}${e.name} ${dateText(e.date)}</li>`
+	).join('') + '</ul></td>';
+}
+
+// アイコンが変わった版だけを取り出す (前と同じ画像なら変わっていない)
+const changedIcons = data => data.filter(e => e.icon).sort(byDate).filter((e, i, all) => !i || e.icon !== all[i - 1].icon);
+
+// 中断は、はじまった年の次の年から表示する
+const rowYear = e => e.until ? Math.min(yearOf(e) + 1, Number(e.until.slice(0, 4))) : yearOf(e);
+
+// 空白のところだけで折り返す (「UTF-8」を途中で切らない)
+const words = text => text.split(' ').map(w => `<span>${w}</span>`).join(' ');
+
+function itemHtml(product, e) {
+	if (e.until) return '';
+	return `<div class="item${e.icon ? '' : ' no-icon'}">
+		${e.icon ? `<div class="icon"><img src="${e.icon}" width="32" height="32" alt=""></div>` : ''}
+		<div>
+			<p class="ver">${e.version.startsWith(product) ? '' : `<span class="product">${product}</span> `}${words(e.version)}</p>
+			<p>${dateText(e.date)}</p>
+			${e.note ? `<p class="rel">${e.note}</p>` : ''}
+		</div>
+	</div>`;
+}
+
+// Tera Term と TTSSH のセル。次の項目がある年まで、縦につなげる
+function productCell(product, cls, data, year, firstYear) {
+	const items = data.filter(e => rowYear(e) === year).sort(byDate);
+	if (!items.length && year !== firstYear) return '';
+
+	const nextYear = Math.min(thisYear + 1, ...data.map(rowYear).filter(y => y > year));
+	const rowspan = nextYear - year;
+	if (!items.length) return `<td rowspan="${rowspan}"></td>`;
+
+	if (items.every(e => e.until)) cls += ' pause';
+	else if (!items.some(e => changedIcons(data).includes(e))) cls += ' same';
+	return `<td class="${cls}" rowspan="${rowspan}"><div class="stay">${items.map(e => itemHtml(product, e)).join('')}</div></td>`;
+}
+
+const firstYear = Math.min(...[...events, ...teraterm, ...ttssh].map(yearOf));
+let html = '';
+for (let year = firstYear; year <= thisYear; year++) {
+	html += `<tr><th scope="row">${year}</th>`
+		+ eventCell(year)
+		+ productCell('Tera Term', 'tt', teraterm, year, firstYear)
+		+ productCell('TTSSH', 'ss', ttssh, year, firstYear)
+		+ '</tr>';
+}
+document.getElementById('rows').innerHTML = html;
+</script>
+</body>
+</html>
